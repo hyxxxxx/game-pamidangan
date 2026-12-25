@@ -1,27 +1,25 @@
-# Game Pamidangan — Adu Domba Garut
+# Game Pamidangan — Main Adu Domba Garut Gratis di Browser
 
-[**Main Game Pamidangan**](https://game-pamidangan.org/) · [**Play in English**](https://game-pamidangan.org/en)
+**Bahasa Indonesia** · [English](./README.en.md)
 
-Pamidangan adalah game adu domba Garut karya Farid Laksmana. Kamu bisa bermain gratis di browser HP atau komputer tanpa mengunduh APK.
+[**Main Game Pamidangan sekarang**](https://game-pamidangan.org/)
 
-## Mulai bermain
+Pamidangan adalah game adu domba Garut karya Farid Laksmana yang terinspirasi dari tradisi Jawa Barat. Kamu bisa langsung bermain di HP atau PC tanpa mengunduh APK. Mau menantang teman? Cukup gunakan satu perangkat untuk bermain berdua.
 
-1. Tekan **Mulai bermain** dan tunggu sampai menu utama muncul. Di HP, putar layar ke posisi mendatar agar arena lebih mudah dilihat.
-2. Pilih **Latihan** untuk mencoba kontrol sebelum bertanding.
-3. Untuk bermain bersama teman di satu layar, pilih **Mulai Tanding → Dua Pemain**.
+## Cara main Pamidangan
 
-Ingin melanjutkan permainan nanti? Gunakan alamat situs, browser, dan perangkat yang sama. Progres di situs pembuat bisa tersimpan terpisah.
+1. Tekan **Mulai bermain** dan tunggu sampai menu utama muncul. Di HP, putar layar ke posisi mendatar agar arena terlihat lebih luas.
+2. Pilih **Latihan** untuk mengenal kontrol. Coba dekati lawan dari jarak yang berbeda untuk melatih waktu serangan.
+3. Saat siap bertanding, pilih **Mulai Tanding**. Untuk bermain bersama teman di satu layar, pilih **Dua Pemain**.
 
-## Panduan / Player guides
+## Panduan Game Pamidangan
 
-| Bahasa Indonesia | English |
-| --- | --- |
-| [Cara main Pamidangan](https://game-pamidangan.org/cara-main) | [How to play](https://game-pamidangan.org/en/cara-main) |
-| [Taktik duel dan mode dua pemain](https://game-pamidangan.org/game-adu-domba) | [Duel tactics and local two-player mode](https://game-pamidangan.org/en/game-adu-domba) |
-| [Tradisi adu domba Garut](https://game-pamidangan.org/adu-domba-garut) | [The West Java tradition behind the game](https://game-pamidangan.org/en/adu-domba-garut) |
+- [Cara bermain di HP dan PC](https://game-pamidangan.org/cara-main) — kenali menu dan kontrol sebelum pertandingan pertama.
+- [Taktik duel dan cara main berdua](https://game-pamidangan.org/game-adu-domba) — pelajari kapan harus mendekat dan kapan harus menunggu.
+- [Tradisi adu domba Garut](https://game-pamidangan.org/adu-domba-garut) — telusuri asal budaya yang menginspirasi permainan ini.
 
-## Quick start in English
+## Kenapa progres permainan tidak muncul?
 
-Open the game in your browser and press **Play**. In the game menu, choose **Latihan** for practice or **Mulai Tanding → Dua Pemain** to share a screen with a friend. On a phone, try landscape mode for a wider view.
+Coba buka kembali alamat situs yang sama di perangkat dan browser yang kamu pakai sebelumnya. Browser bisa menyimpan progres di situs pembuat dan di situs penggemar secara terpisah.
 
-This independent fan guide covers the browser game created by Farid Laksmana. The repository contains documentation only. The creator maintains the game and its updates.
+Panduan ini disusun oleh pengelola situs penggemar independen game-pamidangan.org. Farid Laksmana mengembangkan dan memperbarui game Pamidangan. Repositori ini hanya berisi panduan bermain.
